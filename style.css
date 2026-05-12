@@ -1,0 +1,157 @@
+*{
+    margin: 0 ;
+    padding: 0 ;
+}
+
+body{
+    background-color: #03447a;
+    text-align: center;
+    color: rgb(236, 246, 254);
+    text-shadow:0 0 1rem rgba(237, 250, 250, 0.6);
+}
+/* coolors - for color palettes */
+
+.container{
+    height: 70vh;
+     display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow:0 0 1rem rgba(252, 254, 255, 0.6);
+    font-size: 8vmin;
+    color: #05466e;
+    background-color: #dcf8ff;
+}
+/* vmin - 1% of the viewport's smaller dimension */
+
+#reset-btn{
+    padding: 1rem;
+    font-size: 1.23rem;
+    background-color: rgb(9,21,43);
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem ;
+}
+
+
+#new-btn{
+    padding: 1rem;
+    font-size: 1.23rem;
+    background-color: #080808;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+     box-shadow: 0 0 1rem ;
+}
+
+#msg{
+    color: #ddd2f5;
+    font-size: 5vmin;
+
+}
+
+.msgcontainer{
+    height: 80vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+}
+.hide{
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
